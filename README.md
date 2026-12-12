@@ -57,6 +57,7 @@ Most of my work starts with a business that already runs on spreadsheets, group 
 <div align="center">
 
 <img height="165em" alt="itsnevu's GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=itsnevu&show_icons=true&theme=dark&include_all_commits=true&count_private=true&hide_border=true&disable_animations=true&hide_rank=true&hide=stars&v=2" />
+<img height="165em" alt="itsnevu's WakaTime statistics" src="https://github-readme-stats.vercel.app/api/wakatime?username=itsnevu&layout=compact&theme=dark&hide_border=true&langs_count=8" />
 
 </div>
 
