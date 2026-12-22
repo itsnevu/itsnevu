@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 jobs:
   metrics:
+    environment: wakatime
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -25,5 +26,5 @@ jobs:
           plugin_habits_from: 200
           plugin_habits_charts: yes
           plugin_wakatime: yes
-          plugin_wakatime_token: ${{ secrets.WAKATIME_TOKEN }}
+                    plugin_wakatime_token: ${{ secrets.WAKATIME_API_KEY }}
           plugin_wakatime_user: current
