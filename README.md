@@ -66,3 +66,16 @@ Most of my work starts with a business that already runs on spreadsheets, group 
 <sub>Off the keyboard: running, cycling, swimming.</sub>
 
 </div>
+
+
+## Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=itsnevu&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
+
+<img src="https://streak-stats.demolab.com?user=itsnevu&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=itsnevu&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=1F1F1F&hide_border=true" />
+
+</div>
