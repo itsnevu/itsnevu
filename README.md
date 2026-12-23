@@ -8,6 +8,9 @@
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/navygibran)
 [![Telegram](https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/navgib)
 
+[![Follow](https://img.shields.io/badge/Follow%20@0xnevv-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/0xnevv)
+![Profile views](https://komarev.com/ghpvc/?username=itsnevu&label=Profile%20views&color=000000&style=for-the-badge)
+
 </div>
 
 ## About Me <img src="./img/mona-whisper.gif" width="100px" align="right" alt="" />
@@ -21,6 +24,7 @@ Most of my work starts with a business that already runs on spreadsheets, group 
 **Languages**
 
 ![Go](https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
